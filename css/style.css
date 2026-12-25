@@ -192,4 +192,19 @@ footer {
 .education-page .profile {
     width: 100%;
     margin-bottom: 20px;
+}.education-page {
+    display: block;
+    width: 100%;
+    padding: 50px 8%;
+}
+
+.education-page .home-content {
+    width: 100%;
+    max-width: none;
+}
+
+.education-page .profile {
+    width: 100%;
+    max-width: none;
+    margin-bottom: 20px;
 }
