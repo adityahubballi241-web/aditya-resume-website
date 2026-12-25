@@ -1,4 +1,5 @@
 
+/* General Reset */
 * {
     margin: 0;
     padding: 0;
@@ -176,68 +177,5 @@ footer {
 
     .profile {
         width: 100%;
-    }
-}
-/* Fix Education Page Empty Space */
-.education-page {
-    display: block;
-    padding: 50px 8%;
-}
-
-.education-page .home-content {
-    width: 100%;
-    max-width: 100%;
-}
-
-.education-page .profile {
-    width: 100%;
-    margin-bottom: 20px;
-}.education-page {
-    display: block;
-    width: 100%;
-    padding: 50px 8%;
-}
-
-.education-page .home-content {
-    width: 100%;
-    max-width: none;
-}
-
-.education-page .profile {
-    width: 100%;
-    max-width: none;
-    margin-bottom: 20px;
-}
-/* Education Cards in One Row */
-.education-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    width: 100%;
-    margin-top: 30px;
-}
-
-.education-container .profile {
-    width: 100%;
-    min-width: 0;
-    padding: 25px 20px;
-    text-align: left;
-}
-
-.education-container .profile h2 {
-    color: #155eef;
-    font-size: 20px;
-    margin-bottom: 20px;
-}
-
-.education-container .profile p {
-    line-height: 1.6;
-    overflow-wrap: anywhere;
-}
-
-/* Mobile and tablet layout */
-@media (max-width: 900px) {
-    .education-container {
-        grid-template-columns: 1fr;
     }
 }
