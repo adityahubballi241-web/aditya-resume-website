@@ -208,3 +208,36 @@ footer {
     max-width: none;
     margin-bottom: 20px;
 }
+/* Education Cards in One Row */
+.education-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.education-container .profile {
+    width: 100%;
+    min-width: 0;
+    padding: 25px 20px;
+    text-align: left;
+}
+
+.education-container .profile h2 {
+    color: #155eef;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.education-container .profile p {
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* Mobile and tablet layout */
+@media (max-width: 900px) {
+    .education-container {
+        grid-template-columns: 1fr;
+    }
+}
