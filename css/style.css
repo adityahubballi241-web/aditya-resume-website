@@ -178,3 +178,18 @@ footer {
         width: 100%;
     }
 }
+/* Fix Education Page Empty Space */
+.education-page {
+    display: block;
+    padding: 50px 8%;
+}
+
+.education-page .home-content {
+    width: 100%;
+    max-width: 100%;
+}
+
+.education-page .profile {
+    width: 100%;
+    margin-bottom: 20px;
+}
